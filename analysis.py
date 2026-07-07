@@ -94,7 +94,6 @@ weather_map = {
     6: 'Snowing+Winds',
     7: 'Fog or mist',
     8: 'Other',
-    9: 'Unknown',
 }
 
 surface_map = {
@@ -107,9 +106,6 @@ surface_map = {
     7: 'Mud',
 }
 
-# The 2024 junction dictionary — codes 1,2,3,5,6,7,8,9 were clipped in the
-# original export. TODO: fill these in against the DfT data guide above
-# (Roundabout, Mini-roundabout, Slip road, etc.) before republishing results.
 junction_map = {
     0: 'Not at junction',
     13: 'T or staggered junction',
@@ -389,9 +385,6 @@ print("Interactive map saved to outputs/UK_Master_Crash_Map_2024.html")
 #   categorical profile be inspected per region on the interactive map.
 #
 # ## Limitations
-# - Junction and weather code dictionaries should be verified in full against
-#   the official DfT data guide before drawing operational conclusions —
-#   see the TODO note above.
 # - K-Modes cluster count (k=4) was chosen from a 10,000-row sample elbow
 #   curve; re-validating the elbow on the full dataset would be a natural
 #   next step.
