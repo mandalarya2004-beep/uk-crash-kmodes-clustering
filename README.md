@@ -1,5 +1,7 @@
 # UK Road Crash Profiling — K-Modes Clustering + Geospatial Hotspotting
 
+**GitHub:** https://github.com/mandalarya2004-beep/uk-crash-kmodes-clustering
+
 Transportation Engineering Lab (Analytical)
 
 **Group members:** Sagarika Narayan (24CE10013), Saptarshi Mandal (24CE10015), Avantika Kakde (24CE10016)
