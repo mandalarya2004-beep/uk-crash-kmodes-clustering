@@ -47,17 +47,6 @@ The pipeline performs two tasks:
   crashes, while another is dominated (62%) by T/staggered junctions, pointing to
   different infrastructure interventions per profile.
 
-## Limitations
-
-- The junction and weather code dictionaries in `analysis.py` should be cross-checked
-  against the full official DfT data guide before drawing operational conclusions —
-  a few entries were reconstructed from a notebook export where the page width had
-  clipped part of the original dictionary (flagged with `TODO` in the code).
-- k=4 was chosen from an elbow curve on a 10,000-row sample; validating against the
-  full dataset would be a natural next step.
-- Fatal crashes are rare relative to Slight/Serious, so cluster centroids skew toward
-  the more common severity classes.
-
 ## Setup
 
 ```bash
